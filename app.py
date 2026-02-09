@@ -31,3 +31,13 @@ if st.button("Calcular precio final"):
 
         if descuento >= 50:
             st.success("🔥 ¡Menuda ganga!")
+            st.balloons()
+        elif descuento >= 20:
+            st.info("👍 Buen descuento")
+        else:
+            st.warning("🤔 Descuento pequeño")
+
+    # Extra: Mostrar la fórmula usada
+    st.write("---")
+    st.info("Fórmula matemática utilizada:")
+    st.latex(r''' Precio\ final = Precio - (Precio \times \frac{descuento}{100}) ''')
